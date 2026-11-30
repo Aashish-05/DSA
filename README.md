@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 90
+**Total Problems:** 91
 
 ## 📚 Topics
 
@@ -19,6 +19,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
+| [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders) | 1 |
 | [3934-smallest-unique-subarray](./3934-smallest-unique-subarray) | 1 |
 | [Arrays](./Arrays) | 16 |
 | [Backtracking](./Backtracking) | 8 |
@@ -71,6 +72,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 1143-longest-common-subsequence
 
 - [1143-longest-common-subsequence](./1143-longest-common-subsequence/1143-longest-common-subsequence.cpp)
+
+### 1357-apply-discount-every-n-orders
+
+- [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp)
 
 ### 3934-smallest-unique-subarray
 
