@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 94
+**Total Problems:** 95
 
 ## 📚 Topics
 
@@ -16,6 +16,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
+| [0516-longest-palindromic-subsequence](./0516-longest-palindromic-subsequence) | 1 |
 | [0718-maximum-length-of-repeated-subarray](./0718-maximum-length-of-repeated-subarray) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
@@ -63,6 +64,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0198-house-robber
 
 - [0198-house-robber](./0198-house-robber/0198-house-robber.cpp)
+
+### 0516-longest-palindromic-subsequence
+
+- [0516-longest-palindromic-subsequence](./0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.cpp)
 
 ### 0718-maximum-length-of-repeated-subarray
 
