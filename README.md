@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 97
+**Total Problems:** 98
 
 ## 📚 Topics
 
@@ -17,28 +17,21 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
-| [0516-longest-palindromic-subsequence](./0516-longest-palindromic-subsequence) | 1 |
-| [0718-maximum-length-of-repeated-subarray](./0718-maximum-length-of-repeated-subarray) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
-| [1201-ugly-number-iii](./1201-ugly-number-iii) | 1 |
-| [1202-smallest-string-with-swaps](./1202-smallest-string-with-swaps) | 1 |
-| [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders) | 1 |
-| [3884-first-matching-character-from-both-ends](./3884-first-matching-character-from-both-ends) | 1 |
-| [3934-smallest-unique-subarray](./3934-smallest-unique-subarray) | 1 |
-| [Arrays](./Arrays) | 16 |
+| [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
-| [Binary Search](./Binary Search) | 3 |
-| [DP](./DP) | 24 |
-| [Graphs](./Graphs) | 2 |
+| [Binary Search](./Binary Search) | 5 |
+| [DP](./DP) | 27 |
+| [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
 | [Math](./Math) | 4 |
 | [Miscellaneous](./Miscellaneous) | 1 |
 | [Queue](./Queue) | 1 |
 | [Stack](./Stack) | 8 |
-| [Strings](./Strings) | 10 |
+| [Strings](./Strings) | 11 |
 | [Trees](./Trees) | 1 |
 
 ## 📝 Problems
@@ -71,14 +64,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0198-house-robber](./0198-house-robber/0198-house-robber.cpp)
 
-### 0516-longest-palindromic-subsequence
-
-- [0516-longest-palindromic-subsequence](./0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.cpp)
-
-### 0718-maximum-length-of-repeated-subarray
-
-- [0718-maximum-length-of-repeated-subarray](./0718-maximum-length-of-repeated-subarray/0718-maximum-length-of-repeated-subarray.cpp)
-
 ### 0856-score-of-parentheses
 
 - [0856-score-of-parentheses](./0856-score-of-parentheses/0856-score-of-parentheses.cpp)
@@ -91,26 +76,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [1143-longest-common-subsequence](./1143-longest-common-subsequence/1143-longest-common-subsequence.cpp)
 
-### 1201-ugly-number-iii
-
-- [1201-ugly-number-iii](./1201-ugly-number-iii/1201-ugly-number-iii.cpp)
-
-### 1202-smallest-string-with-swaps
-
-- [1202-smallest-string-with-swaps](./1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.cpp)
-
-### 1357-apply-discount-every-n-orders
-
-- [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp)
-
-### 3884-first-matching-character-from-both-ends
-
-- [3884-first-matching-character-from-both-ends](./3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp)
-
-### 3934-smallest-unique-subarray
-
-- [3934-smallest-unique-subarray](./3934-smallest-unique-subarray/3934-smallest-unique-subarray.cpp)
-
 ### Arrays
 
 - [Two Sum](./Arrays/0001-two-sum)
@@ -121,6 +86,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Minimum Moves To Equal Array Elements Ii](./Arrays/0462-minimum-moves-to-equal-array-elements-ii)
 - [Image Overlap](./Arrays/0835-image-overlap)
 - [Fruit Into Baskets](./Arrays/0904-fruit-into-baskets)
+- [Apply Discount Every N Orders](./Arrays/1357-apply-discount-every-n-orders)
 - [Sum Of Squares Of Special Elements](./Arrays/2778-sum-of-squares-of-special-elements)
 - [Minimum Positive Sum Subarray](./Arrays/3364-minimum-positive-sum-subarray)
 - [Unique 3 Digit Even Numbers](./Arrays/3483-unique-3-digit-even-numbers)
@@ -144,11 +110,14 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### Binary Search
 
 - [Koko Eating Bananas](./Binary Search/0875-koko-eating-bananas)
+- [Ugly Number Iii](./Binary Search/1201-ugly-number-iii)
 - [Minimum Sum Of Squared Difference](./Binary Search/2333-minimum-sum-of-squared-difference)
 - [Fruits Into Baskets Ii](./Binary Search/3477-fruits-into-baskets-ii)
+- [Smallest Unique Subarray](./Binary Search/3934-smallest-unique-subarray)
 
 ### DP
 
+- [Longest Palindromic Substring](./DP/0005-longest-palindromic-substring)
 - [Longest Valid Parentheses](./DP/0032-longest-valid-parentheses)
 - [Maximum Subarray](./DP/0053-maximum-subarray)
 - [Jump Game](./DP/0055-jump-game)
@@ -162,8 +131,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [House Robber Ii](./DP/0213-house-robber-ii)
 - [Coin Change](./DP/0322-coin-change)
 - [Partition Equal Subset Sum](./DP/0416-partition-equal-subset-sum)
+- [Longest Palindromic Subsequence](./DP/0516-longest-palindromic-subsequence)
 - [Coin Change Ii](./DP/0518-coin-change-ii)
 - [Valid Parenthesis String](./DP/0678-valid-parenthesis-string)
+- [Maximum Length Of Repeated Subarray](./DP/0718-maximum-length-of-repeated-subarray)
 - [Minimum Falling Path Sum](./DP/0931-minimum-falling-path-sum)
 - [Longest Common Subsequence](./DP/1143-longest-common-subsequence)
 - [Maximum Number Of Non Overlapping Palindrome Substrings](./DP/2472-maximum-number-of-non-overlapping-palindrome-substrings)
@@ -176,6 +147,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ### Graphs
 
+- [Smallest String With Swaps](./Graphs/1202-smallest-string-with-swaps)
 - [Count Nodes Equal To Average Of Subtree](./Graphs/2265-count-nodes-equal-to-average-of-subtree)
 - [Count Islands With Total Value Divisible By K](./Graphs/3619-count-islands-with-total-value-divisible-by-k)
 
@@ -225,6 +197,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Check If All As Appears Before All Bs](./Strings/2124-check-if-all-as-appears-before-all-bs)
 - [Calculate Digit Sum Of A String](./Strings/2243-calculate-digit-sum-of-a-string)
 - [Reverse Degree Of A String](./Strings/3498-reverse-degree-of-a-string)
+- [First Matching Character From Both Ends](./Strings/3884-first-matching-character-from-both-ends)
 
 ### Trees
 
