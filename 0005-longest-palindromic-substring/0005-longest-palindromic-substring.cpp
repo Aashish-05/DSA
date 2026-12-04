@@ -1,13 +1,13 @@
 class Solution {
 public:
-int dp[1001][1001];
+// int dp[1001][1001];
    bool check(int i,int j,string &s){
             if(i>=j){
                 return 1;
             }
-            if(dp[i][j] !=-1) return dp[i][j];
-            if(s[i]==s[j]) return dp[i][j]= check(i+1,j-1,s);
-            return dp[i][j]=0;
+            // if(dp[i][j] !=-1) return dp[i][j];
+            if(s[i]==s[j]) return check(i+1,j-1,s);
+            return 0;
         }
     string longestPalindrome(string s) {
         // string s1 = s;
@@ -45,7 +45,7 @@ int dp[1001][1001];
         int n = s.size();
         int maxlen = INT_MIN;
         int sp = -1;
-        memset(dp,-1,sizeof(dp));
+        // memset(dp,-1,sizeof(dp));
         for(int i=0;i<n;i++){
             for(int j=i;j<n;j++){
                 if(check(i,j,s)){
