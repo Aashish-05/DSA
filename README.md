@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 96
+**Total Problems:** 97
 
 ## 📚 Topics
 
@@ -12,6 +12,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 |---|---:|
 | [0001-two-sum](./0001-two-sum) | 1 |
 | [0003-longest-substring-without-repeating-characters](./0003-longest-substring-without-repeating-characters) | 1 |
+| [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) | 1 |
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
@@ -49,6 +50,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0003-longest-substring-without-repeating-characters
 
 - [0003-longest-substring-without-repeating-characters](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp)
+
+### 0005-longest-palindromic-substring
+
+- [0005-longest-palindromic-substring](./0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp)
 
 ### 0011-container-with-most-water
 
