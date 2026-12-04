@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 95
+**Total Problems:** 96
 
 ## 📚 Topics
 
@@ -24,6 +24,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [1201-ugly-number-iii](./1201-ugly-number-iii) | 1 |
 | [1202-smallest-string-with-swaps](./1202-smallest-string-with-swaps) | 1 |
 | [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders) | 1 |
+| [3884-first-matching-character-from-both-ends](./3884-first-matching-character-from-both-ends) | 1 |
 | [3934-smallest-unique-subarray](./3934-smallest-unique-subarray) | 1 |
 | [Arrays](./Arrays) | 16 |
 | [Backtracking](./Backtracking) | 8 |
@@ -96,6 +97,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 1357-apply-discount-every-n-orders
 
 - [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp)
+
+### 3884-first-matching-character-from-both-ends
+
+- [3884-first-matching-character-from-both-ends](./3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp)
 
 ### 3934-smallest-unique-subarray
 
