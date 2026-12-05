@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 100
+**Total Problems:** 101
 
 ## 📚 Topics
 
@@ -22,6 +22,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](./1312-minimum-insertion-steps-to-make-a-string-palindrome) | 1 |
+| [3561-resulting-string-after-adjacent-removals](./3561-resulting-string-after-adjacent-removals) | 1 |
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
@@ -85,6 +86,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 1312-minimum-insertion-steps-to-make-a-string-palindrome
 
 - [1312-minimum-insertion-steps-to-make-a-string-palindrome](./1312-minimum-insertion-steps-to-make-a-string-palindrome/1312-minimum-insertion-steps-to-make-a-string-palindrome.cpp)
+
+### 3561-resulting-string-after-adjacent-removals
+
+- [3561-resulting-string-after-adjacent-removals](./3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp)
 
 ### Arrays
 
