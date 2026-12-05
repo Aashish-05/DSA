@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 101
+**Total Problems:** 102
 
 ## 📚 Topics
 
@@ -17,23 +17,21 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
-| [0583-delete-operation-for-two-strings](./0583-delete-operation-for-two-strings) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
+| [1092-shortest-common-supersequence](./1092-shortest-common-supersequence) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
-| [1312-minimum-insertion-steps-to-make-a-string-palindrome](./1312-minimum-insertion-steps-to-make-a-string-palindrome) | 1 |
-| [3561-resulting-string-after-adjacent-removals](./3561-resulting-string-after-adjacent-removals) | 1 |
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
-| [DP](./DP) | 27 |
+| [DP](./DP) | 29 |
 | [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
 | [Math](./Math) | 4 |
 | [Miscellaneous](./Miscellaneous) | 1 |
 | [Queue](./Queue) | 1 |
-| [Stack](./Stack) | 8 |
+| [Stack](./Stack) | 9 |
 | [Strings](./Strings) | 11 |
 | [Trees](./Trees) | 1 |
 
@@ -67,10 +65,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0198-house-robber](./0198-house-robber/0198-house-robber.cpp)
 
-### 0583-delete-operation-for-two-strings
-
-- [0583-delete-operation-for-two-strings](./0583-delete-operation-for-two-strings/0583-delete-operation-for-two-strings.cpp)
-
 ### 0856-score-of-parentheses
 
 - [0856-score-of-parentheses](./0856-score-of-parentheses/0856-score-of-parentheses.cpp)
@@ -79,17 +73,13 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum/0931-minimum-falling-path-sum.cpp)
 
+### 1092-shortest-common-supersequence
+
+- [1092-shortest-common-supersequence](./1092-shortest-common-supersequence/1092-shortest-common-supersequence.cpp)
+
 ### 1143-longest-common-subsequence
 
 - [1143-longest-common-subsequence](./1143-longest-common-subsequence/1143-longest-common-subsequence.cpp)
-
-### 1312-minimum-insertion-steps-to-make-a-string-palindrome
-
-- [1312-minimum-insertion-steps-to-make-a-string-palindrome](./1312-minimum-insertion-steps-to-make-a-string-palindrome/1312-minimum-insertion-steps-to-make-a-string-palindrome.cpp)
-
-### 3561-resulting-string-after-adjacent-removals
-
-- [3561-resulting-string-after-adjacent-removals](./3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp)
 
 ### Arrays
 
@@ -148,10 +138,12 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Partition Equal Subset Sum](./DP/0416-partition-equal-subset-sum)
 - [Longest Palindromic Subsequence](./DP/0516-longest-palindromic-subsequence)
 - [Coin Change Ii](./DP/0518-coin-change-ii)
+- [Delete Operation For Two Strings](./DP/0583-delete-operation-for-two-strings)
 - [Valid Parenthesis String](./DP/0678-valid-parenthesis-string)
 - [Maximum Length Of Repeated Subarray](./DP/0718-maximum-length-of-repeated-subarray)
 - [Minimum Falling Path Sum](./DP/0931-minimum-falling-path-sum)
 - [Longest Common Subsequence](./DP/1143-longest-common-subsequence)
+- [Minimum Insertion Steps To Make A String Palindrome](./DP/1312-minimum-insertion-steps-to-make-a-string-palindrome)
 - [Maximum Number Of Non Overlapping Palindrome Substrings](./DP/2472-maximum-number-of-non-overlapping-palindrome-substrings)
 - [1 01 Knapsack](./DP/1_01_Knapsack.cpp)
 - [2 01 knapsack Top Down](./DP/2_01_knapsack_Top_Down.cpp)
@@ -199,6 +191,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Maximum Nesting Depth Of Two Valid Parentheses Strings](./Stack/1111-maximum-nesting-depth-of-two-valid-parentheses-strings)
 - [Minimum Insertions To Balance A Parentheses String](./Stack/1541-minimum-insertions-to-balance-a-parentheses-string)
 - [Maximum Nesting Depth Of The Parentheses](./Stack/1614-maximum-nesting-depth-of-the-parentheses)
+- [Resulting String After Adjacent Removals](./Stack/3561-resulting-string-after-adjacent-removals)
 
 ### Strings
 
