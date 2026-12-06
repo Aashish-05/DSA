@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 102
+**Total Problems:** 103
 
 ## 📚 Topics
 
@@ -15,6 +15,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) | 1 |
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
+| [0115-distinct-subsequences](./0115-distinct-subsequences) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
@@ -56,6 +57,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0012-integer-to-roman
 
 - [0012-integer-to-roman](./0012-integer-to-roman/0012-integer-to-roman.cpp)
+
+### 0115-distinct-subsequences
+
+- [0115-distinct-subsequences](./0115-distinct-subsequences/0115-distinct-subsequences.cpp)
 
 ### 0152-maximum-product-subarray
 
