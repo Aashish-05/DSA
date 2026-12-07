@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 105
+**Total Problems:** 106
 
 ## 📚 Topics
 
@@ -15,7 +15,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) | 1 |
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
-| [0044-wildcard-matching](./0044-wildcard-matching) | 1 |
+| [0121-best-time-to-buy-and-sell-stock](./0121-best-time-to-buy-and-sell-stock) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
@@ -24,7 +24,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
-| [DP](./DP) | 32 |
+| [DP](./DP) | 33 |
 | [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
@@ -57,9 +57,9 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0012-integer-to-roman](./0012-integer-to-roman/0012-integer-to-roman.cpp)
 
-### 0044-wildcard-matching
+### 0121-best-time-to-buy-and-sell-stock
 
-- [0044-wildcard-matching](./0044-wildcard-matching/0044-wildcard-matching.cpp)
+- [0121-best-time-to-buy-and-sell-stock](./0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp)
 
 ### 0152-maximum-product-subarray
 
@@ -124,6 +124,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [Longest Palindromic Substring](./DP/0005-longest-palindromic-substring)
 - [Longest Valid Parentheses](./DP/0032-longest-valid-parentheses)
+- [Wildcard Matching](./DP/0044-wildcard-matching)
 - [Maximum Subarray](./DP/0053-maximum-subarray)
 - [Jump Game](./DP/0055-jump-game)
 - [Unique Paths](./DP/0062-unique-paths)
