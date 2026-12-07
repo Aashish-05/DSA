@@ -3,25 +3,23 @@ public:
     int minimumBuckets(string ham) {
         int n = ham.size();
         int ans = 0;
-        if(n>=2 && ham[n-1]=='H' && ham[n-2]=='H') return -1;
-        for(int i=0;i<ham.size();i++){
-            if(ham[i]=='H'){
-                if(i<n-1 && ham[i+1]=='.'){
-                    if((i>0 && ham[i-1] !='c') || (i==0)){
-                        ham[i+1]='c';
-                        ans++;
-                    }
-                    
+        for (int i = 0; i < ham.size(); i++) {
+            if (ham[i] == 'H') {
+                // pehle se left me bucket hai
+                if (i > 0 && ham[i - 1] == 'c') {
+                    continue;
                 }
-                else if(i>0 && ham[i-1]=='.'){
+                // right khali hai wha rkh do
+                if (i < n - 1 && ham[i + 1] == '.') {
+                    ham[i + 1] = 'c';
+                    ans++;
+                }
+                //  Warna left khali ho toh wahan rakh do
+                else if (i>0 && ham[i-1] =='.'){
                     ham[i-1]='c';
                     ans++;
                 }
-                
-            }
-            if(i>0 && i<n-1 && ham[i]=='H' && ham[i-1]=='H' && ham[i+1]=='H') return -1;
-            if(i==0 && ham[i]=='H'){
-                if(i<n-1 && ham[i+1]=='H' || (n==1)){
+                else{
                     return -1;
                 }
             }
