@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 108
+**Total Problems:** 109
 
 ## 📚 Topics
 
@@ -21,6 +21,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | 1 |
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
@@ -80,6 +81,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 1143-longest-common-subsequence
 
 - [1143-longest-common-subsequence](./1143-longest-common-subsequence/1143-longest-common-subsequence.cpp)
+
+### 2086-minimum-number-of-food-buckets-to-feed-the-hamsters
+
+- [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp)
 
 ### Arrays
 
