@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 104
+**Total Problems:** 105
 
 ## 📚 Topics
 
@@ -15,7 +15,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) | 1 |
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
-| [0072-edit-distance](./0072-edit-distance) | 1 |
+| [0044-wildcard-matching](./0044-wildcard-matching) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
@@ -24,7 +24,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
-| [DP](./DP) | 31 |
+| [DP](./DP) | 32 |
 | [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
@@ -57,9 +57,9 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0012-integer-to-roman](./0012-integer-to-roman/0012-integer-to-roman.cpp)
 
-### 0072-edit-distance
+### 0044-wildcard-matching
 
-- [0072-edit-distance](./0072-edit-distance/0072-edit-distance.cpp)
+- [0044-wildcard-matching](./0044-wildcard-matching/0044-wildcard-matching.cpp)
 
 ### 0152-maximum-product-subarray
 
@@ -130,6 +130,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Unique Paths Ii](./DP/0063-unique-paths-ii)
 - [Minimum Path Sum](./DP/0064-minimum-path-sum)
 - [Climbing Stairs](./DP/0070-climbing-stairs)
+- [Edit Distance](./DP/0072-edit-distance)
 - [Distinct Subsequences](./DP/0115-distinct-subsequences)
 - [Triangle](./DP/0120-triangle)
 - [Maximum Product Subarray](./DP/0152-maximum-product-subarray)
