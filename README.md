@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 106
+**Total Problems:** 107
 
 ## 📚 Topics
 
@@ -16,6 +16,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
 | [0121-best-time-to-buy-and-sell-stock](./0121-best-time-to-buy-and-sell-stock) | 1 |
+| [0122-best-time-to-buy-and-sell-stock-ii](./0122-best-time-to-buy-and-sell-stock-ii) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
@@ -60,6 +61,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0121-best-time-to-buy-and-sell-stock
 
 - [0121-best-time-to-buy-and-sell-stock](./0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp)
+
+### 0122-best-time-to-buy-and-sell-stock-ii
+
+- [0122-best-time-to-buy-and-sell-stock-ii](./0122-best-time-to-buy-and-sell-stock-ii/0122-best-time-to-buy-and-sell-stock-ii.cpp)
 
 ### 0152-maximum-product-subarray
 
