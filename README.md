@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 103
+**Total Problems:** 104
 
 ## 📚 Topics
 
@@ -15,17 +15,16 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) | 1 |
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
-| [0115-distinct-subsequences](./0115-distinct-subsequences) | 1 |
+| [0072-edit-distance](./0072-edit-distance) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
-| [1092-shortest-common-supersequence](./1092-shortest-common-supersequence) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
-| [DP](./DP) | 29 |
+| [DP](./DP) | 31 |
 | [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
@@ -58,9 +57,9 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0012-integer-to-roman](./0012-integer-to-roman/0012-integer-to-roman.cpp)
 
-### 0115-distinct-subsequences
+### 0072-edit-distance
 
-- [0115-distinct-subsequences](./0115-distinct-subsequences/0115-distinct-subsequences.cpp)
+- [0072-edit-distance](./0072-edit-distance/0072-edit-distance.cpp)
 
 ### 0152-maximum-product-subarray
 
@@ -77,10 +76,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0931-minimum-falling-path-sum
 
 - [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum/0931-minimum-falling-path-sum.cpp)
-
-### 1092-shortest-common-supersequence
-
-- [1092-shortest-common-supersequence](./1092-shortest-common-supersequence/1092-shortest-common-supersequence.cpp)
 
 ### 1143-longest-common-subsequence
 
@@ -135,6 +130,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Unique Paths Ii](./DP/0063-unique-paths-ii)
 - [Minimum Path Sum](./DP/0064-minimum-path-sum)
 - [Climbing Stairs](./DP/0070-climbing-stairs)
+- [Distinct Subsequences](./DP/0115-distinct-subsequences)
 - [Triangle](./DP/0120-triangle)
 - [Maximum Product Subarray](./DP/0152-maximum-product-subarray)
 - [House Robber](./DP/0198-house-robber)
@@ -147,6 +143,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Valid Parenthesis String](./DP/0678-valid-parenthesis-string)
 - [Maximum Length Of Repeated Subarray](./DP/0718-maximum-length-of-repeated-subarray)
 - [Minimum Falling Path Sum](./DP/0931-minimum-falling-path-sum)
+- [Shortest Common Supersequence](./DP/1092-shortest-common-supersequence)
 - [Longest Common Subsequence](./DP/1143-longest-common-subsequence)
 - [Minimum Insertion Steps To Make A String Palindrome](./DP/1312-minimum-insertion-steps-to-make-a-string-palindrome)
 - [Maximum Number Of Non Overlapping Palindrome Substrings](./DP/2472-maximum-number-of-non-overlapping-palindrome-substrings)
