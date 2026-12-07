@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 107
+**Total Problems:** 108
 
 ## 📚 Topics
 
@@ -15,7 +15,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0005-longest-palindromic-substring](./0005-longest-palindromic-substring) | 1 |
 | [0011-container-with-most-water](./0011-container-with-most-water) | 1 |
 | [0012-integer-to-roman](./0012-integer-to-roman) | 1 |
-| [0121-best-time-to-buy-and-sell-stock](./0121-best-time-to-buy-and-sell-stock) | 1 |
 | [0122-best-time-to-buy-and-sell-stock-ii](./0122-best-time-to-buy-and-sell-stock-ii) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
@@ -25,7 +24,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
-| [DP](./DP) | 33 |
+| [DP](./DP) | 35 |
 | [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
@@ -57,10 +56,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0012-integer-to-roman
 
 - [0012-integer-to-roman](./0012-integer-to-roman/0012-integer-to-roman.cpp)
-
-### 0121-best-time-to-buy-and-sell-stock
-
-- [0121-best-time-to-buy-and-sell-stock](./0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp)
 
 ### 0122-best-time-to-buy-and-sell-stock-ii
 
@@ -139,6 +134,8 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Edit Distance](./DP/0072-edit-distance)
 - [Distinct Subsequences](./DP/0115-distinct-subsequences)
 - [Triangle](./DP/0120-triangle)
+- [Best Time To Buy And Sell Stock](./DP/0121-best-time-to-buy-and-sell-stock)
+- [Best Time To Buy And Sell Stock Ii](./DP/0122-best-time-to-buy-and-sell-stock-ii)
 - [Maximum Product Subarray](./DP/0152-maximum-product-subarray)
 - [House Robber](./DP/0198-house-robber)
 - [House Robber Ii](./DP/0213-house-robber-ii)
