@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 109
+**Total Problems:** 110
 
 ## 📚 Topics
 
@@ -25,7 +25,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
 | [Binary Search](./Binary Search) | 5 |
-| [DP](./DP) | 35 |
+| [DP](./DP) | 36 |
 | [Graphs](./Graphs) | 3 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
@@ -155,6 +155,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Shortest Common Supersequence](./DP/1092-shortest-common-supersequence)
 - [Longest Common Subsequence](./DP/1143-longest-common-subsequence)
 - [Minimum Insertion Steps To Make A String Palindrome](./DP/1312-minimum-insertion-steps-to-make-a-string-palindrome)
+- [Minimum Number Of Food Buckets To Feed The Hamsters](./DP/2086-minimum-number-of-food-buckets-to-feed-the-hamsters)
 - [Maximum Number Of Non Overlapping Palindrome Substrings](./DP/2472-maximum-number-of-non-overlapping-palindrome-substrings)
 - [1 01 Knapsack](./DP/1_01_Knapsack.cpp)
 - [2 01 knapsack Top Down](./DP/2_01_knapsack_Top_Down.cpp)
