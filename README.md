@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 110
+**Total Problems:** 111
 
 ## 📚 Topics
 
@@ -21,6 +21,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
+| [1791-find-center-of-star-graph](./1791-find-center-of-star-graph) | 1 |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | 1 |
 | [Arrays](./Arrays) | 17 |
 | [Backtracking](./Backtracking) | 8 |
@@ -81,6 +82,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 1143-longest-common-subsequence
 
 - [1143-longest-common-subsequence](./1143-longest-common-subsequence/1143-longest-common-subsequence.cpp)
+
+### 1791-find-center-of-star-graph
+
+- [1791-find-center-of-star-graph](./1791-find-center-of-star-graph/1791-find-center-of-star-graph.cpp)
 
 ### 2086-minimum-number-of-food-buckets-to-feed-the-hamsters
 
@@ -226,11 +231,3 @@ A collection of Data Structures and Algorithms solutions in C++.
 ---
 
 ⭐ Built while preparing for coding interviews.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Graph Theory
-|  |
-| ------- |
-| [1791-find-center-of-star-graph](https://github.com/Aashish-05/DSA/tree/master/1791-find-center-of-star-graph) |
-<!---LeetCode Topics End-->
