@@ -226,3 +226,11 @@ A collection of Data Structures and Algorithms solutions in C++.
 ---
 
 ⭐ Built while preparing for coding interviews.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Aashish-05/DSA/tree/master/1791-find-center-of-star-graph) |
+<!---LeetCode Topics End-->
