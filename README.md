@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 111
+**Total Problems:** 112
 
 ## 📚 Topics
 
@@ -18,6 +18,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0122-best-time-to-buy-and-sell-stock-ii](./0122-best-time-to-buy-and-sell-stock-ii) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
+| [0229-majority-element-ii](./0229-majority-element-ii) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
@@ -70,6 +71,10 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### 0198-house-robber
 
 - [0198-house-robber](./0198-house-robber/0198-house-robber.cpp)
+
+### 0229-majority-element-ii
+
+- [0229-majority-element-ii](./0229-majority-element-ii/0229-majority-element-ii.cpp)
 
 ### 0856-score-of-parentheses
 
