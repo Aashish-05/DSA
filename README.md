@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ## 📊 Progress
 
-**Total Problems:** 112
+**Total Problems:** 114
 
 ## 📚 Topics
 
@@ -18,17 +18,16 @@ A collection of Data Structures and Algorithms solutions in C++.
 | [0122-best-time-to-buy-and-sell-stock-ii](./0122-best-time-to-buy-and-sell-stock-ii) | 1 |
 | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | 1 |
 | [0198-house-robber](./0198-house-robber) | 1 |
-| [0229-majority-element-ii](./0229-majority-element-ii) | 1 |
 | [0856-score-of-parentheses](./0856-score-of-parentheses) | 1 |
 | [0931-minimum-falling-path-sum](./0931-minimum-falling-path-sum) | 1 |
 | [1143-longest-common-subsequence](./1143-longest-common-subsequence) | 1 |
-| [1791-find-center-of-star-graph](./1791-find-center-of-star-graph) | 1 |
+| [1796-second-largest-digit-in-a-string](./1796-second-largest-digit-in-a-string) | 1 |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | 1 |
-| [Arrays](./Arrays) | 17 |
+| [Arrays](./Arrays) | 18 |
 | [Backtracking](./Backtracking) | 8 |
-| [Binary Search](./Binary Search) | 5 |
+| [Binary Search](./Binary Search) | 6 |
 | [DP](./DP) | 36 |
-| [Graphs](./Graphs) | 3 |
+| [Graphs](./Graphs) | 4 |
 | [Greedy](./Greedy) | 1 |
 | [LinkedList](./LinkedList) | 1 |
 | [Math](./Math) | 4 |
@@ -72,10 +71,6 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [0198-house-robber](./0198-house-robber/0198-house-robber.cpp)
 
-### 0229-majority-element-ii
-
-- [0229-majority-element-ii](./0229-majority-element-ii/0229-majority-element-ii.cpp)
-
 ### 0856-score-of-parentheses
 
 - [0856-score-of-parentheses](./0856-score-of-parentheses/0856-score-of-parentheses.cpp)
@@ -88,9 +83,9 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 - [1143-longest-common-subsequence](./1143-longest-common-subsequence/1143-longest-common-subsequence.cpp)
 
-### 1791-find-center-of-star-graph
+### 1796-second-largest-digit-in-a-string
 
-- [1791-find-center-of-star-graph](./1791-find-center-of-star-graph/1791-find-center-of-star-graph.cpp)
+- [1796-second-largest-digit-in-a-string](./1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.cpp)
 
 ### 2086-minimum-number-of-food-buckets-to-feed-the-hamsters
 
@@ -103,6 +98,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 - [Next Permutation](./Arrays/0031-next-permutation)
 - [Valid Sudoku](./Arrays/0036-valid-sudoku)
 - [Set Matrix Zeroes](./Arrays/0073-set-matrix-zeroes)
+- [Majority Element Ii](./Arrays/0229-majority-element-ii)
 - [Minimum Moves To Equal Array Elements Ii](./Arrays/0462-minimum-moves-to-equal-array-elements-ii)
 - [Image Overlap](./Arrays/0835-image-overlap)
 - [Fruit Into Baskets](./Arrays/0904-fruit-into-baskets)
@@ -129,6 +125,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 
 ### Binary Search
 
+- [First Bad Version](./Binary Search/0278-first-bad-version)
 - [Koko Eating Bananas](./Binary Search/0875-koko-eating-bananas)
 - [Ugly Number Iii](./Binary Search/1201-ugly-number-iii)
 - [Minimum Sum Of Squared Difference](./Binary Search/2333-minimum-sum-of-squared-difference)
@@ -177,6 +174,7 @@ A collection of Data Structures and Algorithms solutions in C++.
 ### Graphs
 
 - [Smallest String With Swaps](./Graphs/1202-smallest-string-with-swaps)
+- [Find Center Of Star Graph](./Graphs/1791-find-center-of-star-graph)
 - [Count Nodes Equal To Average Of Subtree](./Graphs/2265-count-nodes-equal-to-average-of-subtree)
 - [Count Islands With Total Value Divisible By K](./Graphs/3619-count-islands-with-total-value-divisible-by-k)
 
